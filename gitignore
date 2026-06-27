@@ -1,0 +1,18 @@
+# ============================================
+# Archivos generados por la compilacion (ML64 / LINK)
+# No se versionan: se regeneran al ejecutar construir_y_abrir.bat
+# ============================================
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.map
+
+# ============================================
+# Archivos temporales del sistema / editor
+# ============================================
+Thumbs.db
+desktop.ini
+.vs/
+*.user
+*~
